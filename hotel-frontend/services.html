@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="dashboard.js"></script> <!-- IMPORTANT -->
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">🏨 LuxeStay HMS</div>
+  <ul>
+    <li><a href="index.html">Dashboard</a></li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="bookings.html">Bookings</a></li>
+    <li><a href="guests.html">Guests</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <h2>🛎 Services</h2>
+  <div class="service-form">
+  <h3>Request Service</h3>
+
+  <input type="text" id="serviceRoom" placeholder="Room Number">
+
+  <select id="serviceName">
+    <option>Breakfast</option>
+    <option>Laundry</option>
+    <option>Room Cleaning</option>
+    <option>Spa</option>
+  </select>
+
+  <input type="number" id="quantity" placeholder="Quantity">
+
+  <button onclick="addService()">Request Service</button>
+</div>
+
+  <!-- 🔥 DYNAMIC SERVICES -->
+  <div class="services-grid" id="servicesContainer"></div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxeStay HMS</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="dashboard.js"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="LuxeStay HMS logo de.png" alt="Logo">
+    <span>LuxeStay HMS</span>
+  </div>
+
+  <ul>
+    <li><a href="index.html" class="active">Dashboard</a></li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="bookings.html">Bookings</a></li>
+    <li><a href="guests.html">Guests</a></li>
+    <li><a href="services.html">Services</a></li>
+  </ul>
+</nav>
+
+<!-- MAIN -->
+<div class="container">
+
+  <h2>Welcome back, Admin 👋</h2>
+
+  <!-- CARDS -->
+  <div class="cards">
+    <div class="card">
+      <h4>Total Bookings</h4>
+      <p id="totalBookings">0</p>
+    </div>
+
+    <div class="card">
+      <h4>Available Rooms</h4>
+      <p id="availableRooms">0</p>
+    </div>
+
+    <div class="card">
+      <h4>Revenue</h4>
+      <p id="revenue">₹0</p>
+    </div>
+
+    <div class="card">
+      <h4>Staff</h4>
+      <p id="staff">0</p>
+    </div>
+  </div>
+
+  <div class="grid">
+
+    <!-- LEFT -->
+    <div>
+
+      <!-- ROOM STATUS (🔥 DYNAMIC) -->
+      <div class="box">
+        <h3>Room Status</h3>
+        <div class="rooms" id="roomsContainer"></div>
+      </div>
+
+      <!-- RECENT BOOKINGS (🔥 DYNAMIC) -->
+      <div class="box">
+        <h3>Recent Bookings</h3>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Room</th>
+                <th>Status</th>
+                <th>Amount</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+
+            <tbody id="recentBookings"></tbody>
+
+          </table>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div>
+
+      <!-- ADD BOOKING -->
+      <div class="box">
+        <h3>Add New Booking</h3>
+
+        <input type = "text" id = "name" placeholder="Guest Name">
+        <input type = "text" id = "room" , placeholder = "Room Nunber">
+        <input type = "text" id = "phone" placeholder="Phone Number">
+        <input type = "text" id = "address" placeholder="Address">
+        <input type = "text" id = "idproof" placeholder="ID Proof">
+        <input type = "date" id = "checkout" placeholder="Expected Checkout Date">
+
+        <button onclick="addBooking()">Confirm Booking</button>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="box">
+        <h3>Pending Services</h3>
+
+        <div id = "pendingServices"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

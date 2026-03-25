@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guests</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">🏨 LuxeStay HMS</div>
+  <ul>
+    <li><a href="index.html">Dashboard</a></li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="bookings.html">Bookings</a></li>
+    <li><a href="guests.html" class="active">Guests</a></li>
+    <li><a href="services.html">Services</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <h2>👤 Guest Details</h2>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Guest Name</th>
+          <th>Phone</th>
+          <th>ID Proof</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody id = "guestTable"></tbody>
+    </table>
+  </div>
+</div>
+
+</body>
+</html>
